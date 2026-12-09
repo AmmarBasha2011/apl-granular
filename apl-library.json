@@ -1,20 +1,20 @@
 {
-  "name": "granular",
-  "package": "granular",
-  "version": "1.0.0",
-  "title": "مكتبة granular — مكتبة granular للغة APL للغة APL",
-  "description": "مكتبة granular للغة APL. كلمات عربية للغة APL تلف حزمة granular.",
-  "entry": "granular_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "granular"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "granular"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-granular"
+ "name": "granular",
+ "package": "granular",
+ "version": "1.0.0",
+ "title": "مكتبة granular للغة APL",
+ "description": "مكتبة granular للغة APL. كلمات عربية للغة APL تلف حزمة granular.",
+ "entry": "granular_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "granular"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "granular"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-granular"
 }
