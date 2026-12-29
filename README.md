@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة granular للغة APL
 
 مكتبة granular للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `granular`.
